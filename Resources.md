@@ -1,0 +1,1 @@
+> Sebastian - tänker att detta kan användas för alla dina länkar ist för i vår stora wiki. Ex så som [dessa du länka](https://github.com/airbnb/javascript#references) har.
