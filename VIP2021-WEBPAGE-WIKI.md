@@ -31,6 +31,15 @@ let FIRST_NAME = 'Erik';
 let firstName = 'Erik';
 ```
 
+* Put semicolons ´;´ after every instruction.
+```javascript
+// bad
+let name = 'Erik'
+
+// good
+let name = 'Erik';
+```
+
 **[⬆ back to top](#table-of-contents)**
 
 ## Objects
